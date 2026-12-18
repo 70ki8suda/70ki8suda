@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="324" viewBox="0 0 840 324">
-<title>70ki8suda — Portfolio &amp; KNo(w)des · ポートフォリオと、AIとともに思考を深める記事・知識のつながり。</title>
-<rect width="840" height="324" fill="#101b1d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="550" viewBox="0 0 840 550">
+<title>70ki8suda — Portfolio &amp; KNo(w)des · ポートフォリオと、AIとともに思考を深める記事・知識のつながり。 I use AI to create computer graphics, games and music tools. 459 public commits by repository primary language (18 Dec 2025 – 17 Dec 2026): TypeScript 77.8%, Rust 12.6%, Swift 3.3%, JavaScript 3.3%, HTML 2.4%, Unclassified 0.7%</title>
+<rect width="840" height="550" fill="#101b1d"/>
 <style>@media(prefers-reduced-motion:no-preference){.wave{animation:drift 7s ease-in-out infinite alternate}@keyframes drift{to{transform:translateY(-7px)}}}</style>
 <g class="wave">
 <path d="M290,166.0 294,166.0 298,165.9 302,165.7 306,165.4 310,165.1 314,164.6 318,164.1 322,163.5 326,162.7 330,161.9 334,161.0 338,159.9 342,158.7 346,157.4 350,155.9 354,154.3 358,152.6 362,150.6 366,148.6 370,146.4 374,144.0 378,141.5 382,138.9 386,136.1 390,133.3 394,130.4 398,129.6 402,129.6 406,129.7 410,129.9 414,130.3 418,130.8 422,131.6 426,132.4 430,133.5 434,134.8 438,136.3 442,137.9 446,139.7 450,141.8 454,143.9 458,146.3 462,148.8 466,151.4 470,154.1 474,156.9 478,159.7 482,162.6 486,165.4 490,168.2 494,170.8 498,173.3 502,175.7 506,177.8 510,179.6 514,181.2 518,182.3 522,183.1 526,183.5 530,183.4 534,182.9 538,181.8 542,180.2 546,178.1 550,175.4 554,172.1 558,168.4 562,164.1 566,159.3 570,154.0 574,148.3 578,142.2 582,135.7 586,128.9 590,121.8 594,114.6 598,107.3 602,99.9 606,92.5 610,85.2 614,78.0 618,71.1 622,64.4 626,58.1 630,52.2 634,46.8 638,42.0 642,37.6 646,33.9 650,30.8 654,28.4 658,26.6 662,25.6 666,25.2 670,25.5 674,26.4 678,28.0 682,30.3 686,33.0 690,36.4 694,40.2 698,44.5 702,49.1 706,54.1 710,59.4 714,64.9 718,70.5 722,76.3 726,82.1 730,87.9 734,93.7 738,99.3 742,104.8 746,110.1 750,115.2 754,120.0 758,124.6 762,128.9 766,132.8 770,136.4 774,139.6 778,142.6 782,145.1 786,147.4 790,149.3 794,150.9 798,152.2 802,153.2 806,153.9 810,154.4 814,154.7 818,154.8 822,154.7 826,154.4 830,154.0 834,153.5 838,152.9 842,152.2" stroke="#65deca" stroke-opacity="0.26" stroke-width="1.15" fill="none"/>
@@ -45,6 +45,34 @@
 <path d="M786 44l18 -18m-16 0h16v16" stroke="#65deca" stroke-width="2" fill="none"/>
 <text x="30" y="154" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="48" text-anchor="start">70ki8suda</text>
 <text x="32" y="193" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" text-anchor="start">Portfolio &amp; KNo(w)des</text>
-<text x="32" y="296" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">SELECTED WORK</text>
-<text x="808" y="296" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" text-anchor="end">MIDI tools for macOS</text>
+<text x="32" y="282" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="22" text-anchor="start">I use AI to create computer graphics, games and music tools.</text>
+<path d="M32 316H808" stroke="#314447" stroke-width="1" fill="none"/>
+<text x="32" y="356" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">459 PUBLIC COMMITS</text>
+<text x="808" y="356" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" text-anchor="end">By repo primary language · 18 Dec 2025 – 17 Dec 2026</text>
+<path d="M32.00 383h602.56" stroke="#65deca" stroke-width="9" fill="none"/>
+<path d="M32 422h10" stroke="#65deca" stroke-width="10" fill="none"/>
+<text x="52" y="428" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">TypeScript</text>
+<text x="264" y="428" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">77.8%</text>
+<path d="M635.56 383h97.06" stroke="#ce785c" stroke-width="9" fill="none"/>
+<path d="M304 422h10" stroke="#ce785c" stroke-width="10" fill="none"/>
+<text x="324" y="428" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Rust</text>
+<text x="536" y="428" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">12.6%</text>
+<path d="M733.61 383h24.36" stroke="#7793c4" stroke-width="9" fill="none"/>
+<path d="M576 422h10" stroke="#7793c4" stroke-width="10" fill="none"/>
+<text x="596" y="428" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Swift</text>
+<text x="808" y="428" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">3.3%</text>
+<path d="M758.97 383h24.36" stroke="#d3ae50" stroke-width="9" fill="none"/>
+<path d="M32 456h10" stroke="#d3ae50" stroke-width="10" fill="none"/>
+<text x="52" y="462" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">JavaScript</text>
+<text x="264" y="462" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">3.3%</text>
+<path d="M784.33 383h17.60" stroke="#9d81ac" stroke-width="9" fill="none"/>
+<path d="M304 456h10" stroke="#9d81ac" stroke-width="10" fill="none"/>
+<text x="324" y="462" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">HTML</text>
+<text x="536" y="462" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">2.4%</text>
+<path d="M802.93 383h4.07" stroke="#889696" stroke-width="9" fill="none"/>
+<path d="M576 456h10" stroke="#889696" stroke-width="10" fill="none"/>
+<text x="596" y="462" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Unclassified</text>
+<text x="808" y="462" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">0.7%</text>
+<text x="32" y="522" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">SELECTED WORK</text>
+<text x="808" y="522" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" text-anchor="end">MIDI tools for macOS</text>
 </svg>
