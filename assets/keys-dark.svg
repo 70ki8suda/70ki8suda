@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="82" viewBox="0 0 840 82">
+<title>Kontrol — MIDI light guide</title>
+<rect width="840" height="82" fill="#101b1d"/>
+<path d="M32 .5H808" stroke="#314447" stroke-width="1" fill="none"/>
+<text x="32" y="48" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">01</text>
+<path d="M86 28h38v26H86z M95 28v26m10 -26v26m10 -26v26 M94 28v14h2V28m18 0v14h2V28" stroke="#65deca" stroke-width="1.8" fill="none"/>
+<text x="156" y="49" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="23" text-anchor="start">Kontrol — MIDI light guide</text>
+<path d="M786 50l18 -18m-16 0h16v16" stroke="#65deca" stroke-width="2" fill="none"/>
+</svg>

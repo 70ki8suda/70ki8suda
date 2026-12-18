@@ -1,3 +1,4 @@
-- 👋 Hi, I’m @70ki8suda
-
-[70ki8suda — Portfolio & KNo(w)des](https://70ki8suda.com/) — ポートフォリオと、AIとともに思考を深める記事・知識のつながり。
+<a href="https://70ki8suda.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/home-dark.svg"><img src="assets/home-light.svg" width="100%" alt="70ki8suda — Portfolio &amp; KNo(w)des · ポートフォリオと、AIとともに思考を深める記事・知識のつながり。"></picture></a>
+<a href="https://github.com/70ki8suda/kontrol-midi-light-navigation-practice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/keys-dark.svg"><img src="assets/keys-light.svg" width="100%" alt="Kontrol — MIDI light guide"></picture></a>
+<a href="https://github.com/70ki8suda/chord-progression-drill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chords-dark.svg"><img src="assets/chords-light.svg" width="100%" alt="Chord progression drill"></picture></a>
+<a href="https://github.com/70ki8suda/guitar-fretboard-trainer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/strings-dark.svg"><img src="assets/strings-light.svg" width="100%" alt="Guitar fretboard trainer"></picture></a>
