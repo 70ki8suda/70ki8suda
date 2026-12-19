@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="82" viewBox="0 0 840 82">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="58" viewBox="0 0 840 58">
 <title>Push Deck — Push 3 shortcuts</title>
-<rect width="840" height="82" fill="#f4f7f6"/>
-<path d="M32 .5H808" stroke="#cbd9d6" stroke-width="1" fill="none"/>
-<text x="32" y="48" fill="#506462" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">02</text>
+<rect width="840" height="58" fill="#f4f7f6"/>
+<path d="M32 .5H808" stroke="#cbd9d6"/>
+<g transform="translate(-30 -1) scale(.73)">
 <path d="M87 28h6v6h-6Z M87 38h6v6h-6Z M87 48h6v6h-6Z M97 28h6v6h-6Z M97 38h6v6h-6Z M97 48h6v6h-6Z M107 28h6v6h-6Z M107 38h6v6h-6Z M107 48h6v6h-6Z M117 28h6v6h-6Z M117 38h6v6h-6Z M117 48h6v6h-6Z" stroke="#00796f" stroke-width="1.8" fill="none"/>
-<text x="156" y="49" fill="#142625" font-family="Helvetica Neue,Arial,sans-serif" font-size="23" text-anchor="start">Push Deck — Push 3 shortcuts</text>
-<path d="M786 50l18 -18m-16 0h16v16" stroke="#00796f" stroke-width="2" fill="none"/>
+</g>
+<text x="84" y="36" fill="#142625" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="21" text-anchor="start">Push Deck</text>
+<text x="760" y="35" fill="#506462" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="18" text-anchor="end">Push 3 shortcuts · macOS</text>
+<path d="M792 36l14 -14m-13 0h13v13" stroke="#00796f" stroke-width="1.8" fill="none"/>
 </svg>

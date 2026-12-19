@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84">
 <title>Contrea Night in OSAKA · 2026.12.15 — 副操縦士は私の方だった？ — AI時代のフライトプランと検証設計（発表スライド）</title>
-<rect width="840" height="168" fill="#101b1d"/>
-<text x="32" y="45" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17">TALK SLIDES</text>
-<text x="808" y="45" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" text-anchor="end">Contrea Night in OSAKA · 2026.12.15</text>
-<path d="M32 68.5H808" stroke="#314447"/>
+<rect width="840" height="84" fill="#101b1d"/>
+<path d="M32 .5H808" stroke="#314447"/>
+<g transform="translate(10 -35) scale(.65)">
 <path d="M52 102Q55 94 58 102L59 112L76 124V127L59 121L58 132L64 137V139L55 137L46 139V137L52 132L51 121L34 127V124L51 112Z" fill="#65deca" transform="rotate(42 55 118)"/>
-<g font-family="Hiragino Sans,Yu Gothic,sans-serif">
-<text x="104" y="111" fill="#e6f2ef" font-size="23">副操縦士は私の方だった？</text>
-<text x="104" y="141" fill="#a2b9b7" font-size="18">AI時代のフライトプランと検証設計</text>
 </g>
-<path d="M786 127l18 -18m-16 0h16v16" stroke="#65deca" stroke-width="2" fill="none"/>
+<text x="84" y="35" fill="#e6f2ef" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="20" text-anchor="start">副操縦士は私の方だった？</text>
+<text x="84" y="61" fill="#a2b9b7" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="17" text-anchor="start">AI時代のフライトプランと検証設計</text>
+<text x="760" y="35" fill="#a2b9b7" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="18" text-anchor="end">Contrea Night in OSAKA</text>
+<text x="760" y="61" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="16" text-anchor="end">SLIDES · 2026.12.15</text>
+<path d="M792 49l14 -14m-13 0h13v13" stroke="#65deca" stroke-width="1.8" fill="none"/>
 </svg>

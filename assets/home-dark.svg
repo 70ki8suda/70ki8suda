@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="550" viewBox="0 0 840 550">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300">
 <title>70ki8suda — Portfolio &amp; KNo(w)des · ポートフォリオと、AIとともに思考を深める記事・知識のつながり。 I use AI to create computer graphics, games and music tools. 459 public commits by repository primary language (18 Dec 2025 – 17 Dec 2026): TypeScript 77.8%, Rust 12.6%, Swift 3.3%, JavaScript 3.3%, HTML 2.4%, Unclassified 0.7%</title>
-<rect width="840" height="550" fill="#101b1d"/>
+<rect width="840" height="300" fill="#101b1d"/>
+<g transform="translate(257 2) scale(.695 .53)">
 <style>@media(prefers-reduced-motion:no-preference){.wave{animation:drift 7s ease-in-out infinite alternate}@keyframes drift{to{transform:translateY(-7px)}}}</style>
 <g class="wave">
 <path d="M290,166.0 294,166.0 298,165.9 302,165.7 306,165.4 310,165.1 314,164.6 318,164.1 322,163.5 326,162.7 330,161.9 334,161.0 338,159.9 342,158.7 346,157.4 350,155.9 354,154.3 358,152.6 362,150.6 366,148.6 370,146.4 374,144.0 378,141.5 382,138.9 386,136.1 390,133.3 394,130.4 398,129.6 402,129.6 406,129.7 410,129.9 414,130.3 418,130.8 422,131.6 426,132.4 430,133.5 434,134.8 438,136.3 442,137.9 446,139.7 450,141.8 454,143.9 458,146.3 462,148.8 466,151.4 470,154.1 474,156.9 478,159.7 482,162.6 486,165.4 490,168.2 494,170.8 498,173.3 502,175.7 506,177.8 510,179.6 514,181.2 518,182.3 522,183.1 526,183.5 530,183.4 534,182.9 538,181.8 542,180.2 546,178.1 550,175.4 554,172.1 558,168.4 562,164.1 566,159.3 570,154.0 574,148.3 578,142.2 582,135.7 586,128.9 590,121.8 594,114.6 598,107.3 602,99.9 606,92.5 610,85.2 614,78.0 618,71.1 622,64.4 626,58.1 630,52.2 634,46.8 638,42.0 642,37.6 646,33.9 650,30.8 654,28.4 658,26.6 662,25.6 666,25.2 670,25.5 674,26.4 678,28.0 682,30.3 686,33.0 690,36.4 694,40.2 698,44.5 702,49.1 706,54.1 710,59.4 714,64.9 718,70.5 722,76.3 726,82.1 730,87.9 734,93.7 738,99.3 742,104.8 746,110.1 750,115.2 754,120.0 758,124.6 762,128.9 766,132.8 770,136.4 774,139.6 778,142.6 782,145.1 786,147.4 790,149.3 794,150.9 798,152.2 802,153.2 806,153.9 810,154.4 814,154.7 818,154.8 822,154.7 826,154.4 830,154.0 834,153.5 838,152.9 842,152.2" stroke="#65deca" stroke-opacity="0.26" stroke-width="1.15" fill="none"/>
@@ -41,38 +42,36 @@
 <path d="M290,166.0 294,166.0 298,166.1 302,166.2 306,166.4 310,166.6 314,166.9 318,167.4 322,167.9 326,168.6 330,169.4 334,170.4 338,171.7 342,173.2 346,175.0 350,177.2 354,179.7 358,182.6 362,185.9 366,189.6 370,193.8 374,198.5 378,203.6 382,209.2 386,215.1 390,221.4 394,228.0 398,231.1 402,232.6 406,233.8 410,234.6 414,235.0 418,235.0 422,234.4 426,233.4 430,231.8 434,229.7 438,227.0 442,223.8 446,220.1 450,215.8 454,211.0 458,205.8 462,200.1 466,194.0 470,187.5 474,180.7 478,173.7 482,166.5 486,159.2 490,151.8 494,144.4 498,137.0 502,129.9 506,122.9 510,116.3 514,110.0 518,104.1 522,98.6 526,93.7 530,89.4 534,85.6 538,82.5 542,80.0 546,78.2 550,77.1 554,76.7 558,77.0 562,77.9 566,79.5 570,81.7 574,84.4 578,87.7 582,91.5 586,95.8 590,100.4 594,105.4 598,110.6 602,116.1 606,121.8 610,127.5 614,133.3 618,139.1 622,144.9 626,150.6 630,156.1 634,161.4 638,166.5 642,171.3 646,175.9 650,180.2 654,184.1 658,187.7 662,191.0 666,194.0 670,196.5 674,198.8 678,200.7 682,202.3 686,203.7 690,204.7 694,205.4 698,206.0 702,206.2 706,206.3 710,206.2 714,206.0 718,205.6 722,205.1 726,204.5 730,203.8 734,203.1 738,202.3 742,201.5 746,200.7 750,199.9 754,199.1 758,198.4 762,197.6 766,196.9 770,196.3 774,195.7 778,195.1 782,194.6 786,194.2 790,193.8 794,193.4 798,193.1 802,192.9 806,192.7 810,192.5 814,192.4 818,192.3 822,192.2 826,192.2 830,192.2 834,192.2 838,192.2 842,192.2" stroke="#65deca" stroke-opacity="0.80" stroke-width="1.15" fill="none"/>
 <path d="M290,166.0 294,166.0 298,166.1 302,166.2 306,166.4 310,166.7 314,167.1 318,167.5 322,168.1 326,168.9 330,169.8 334,171.0 338,172.3 342,174.0 346,176.0 350,178.3 354,181.0 358,184.1 362,187.6 366,191.6 370,196.0 374,200.9 378,206.2 382,211.8 386,217.9 390,224.3 394,230.9 398,233.8 402,235.1 406,236.0 410,236.5 414,236.5 418,236.1 422,235.1 426,233.6 430,231.6 434,229.1 438,226.0 442,222.4 446,218.2 450,213.5 454,208.4 458,202.7 462,196.7 466,190.3 470,183.6 474,176.6 478,169.4 482,162.1 486,154.7 490,147.3 494,140.0 498,132.8 502,125.8 506,119.1 510,112.7 514,106.7 518,101.1 522,96.1 526,91.7 530,87.8 534,84.5 538,81.9 542,80.0 546,78.8 550,78.2 554,78.4 558,79.1 562,80.6 566,82.6 570,85.3 574,88.5 578,92.2 582,96.3 586,100.9 590,105.8 594,111.0 598,116.5 602,122.1 606,127.8 610,133.6 614,139.4 618,145.2 622,150.9 626,156.4 630,161.8 634,167.0 638,171.9 642,176.5 646,180.8 650,184.8 654,188.5 658,191.9 662,194.9 666,197.5 670,199.9 674,201.8 678,203.5 682,204.9 686,206.0 690,206.8 694,207.3 698,207.7 702,207.8 706,207.7 710,207.5 714,207.1 718,206.7 722,206.1 726,205.4 730,204.7 734,203.9 738,203.1 742,202.3 746,201.5 750,200.8 754,200.0 758,199.2 762,198.6 766,197.9 770,197.3 774,196.7 778,196.2 782,195.8 786,195.3 790,195.0 794,194.7 798,194.4 802,194.2 806,194.0 810,193.9 814,193.8 818,193.7 822,193.6 826,193.6 830,193.6 834,193.6 838,193.7 842,193.7" stroke="#65deca" stroke-opacity="0.82" stroke-width="1.15" fill="none"/>
 </g>
-<text x="32" y="44" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="start">70ki8suda.com</text>
-<path d="M786 44l18 -18m-16 0h16v16" stroke="#65deca" stroke-width="2" fill="none"/>
-<text x="30" y="154" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="48" text-anchor="start">70ki8suda</text>
-<text x="32" y="193" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" text-anchor="start">Portfolio &amp; KNo(w)des</text>
-<text x="32" y="282" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="22" text-anchor="start">I use AI to create computer graphics, games and music tools.</text>
-<path d="M32 316H808" stroke="#314447" stroke-width="1" fill="none"/>
-<text x="32" y="356" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">459 PUBLIC COMMITS</text>
-<text x="808" y="356" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" text-anchor="end">By repo primary language · 18 Dec 2025 – 17 Dec 2026</text>
-<path d="M32.00 383h602.56" stroke="#65deca" stroke-width="9" fill="none"/>
-<path d="M32 422h10" stroke="#65deca" stroke-width="10" fill="none"/>
-<text x="52" y="428" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">TypeScript</text>
-<text x="264" y="428" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">77.8%</text>
-<path d="M635.56 383h97.06" stroke="#ce785c" stroke-width="9" fill="none"/>
-<path d="M304 422h10" stroke="#ce785c" stroke-width="10" fill="none"/>
-<text x="324" y="428" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Rust</text>
-<text x="536" y="428" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">12.6%</text>
-<path d="M733.61 383h24.36" stroke="#7793c4" stroke-width="9" fill="none"/>
-<path d="M576 422h10" stroke="#7793c4" stroke-width="10" fill="none"/>
-<text x="596" y="428" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Swift</text>
-<text x="808" y="428" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">3.3%</text>
-<path d="M758.97 383h24.36" stroke="#d3ae50" stroke-width="9" fill="none"/>
-<path d="M32 456h10" stroke="#d3ae50" stroke-width="10" fill="none"/>
-<text x="52" y="462" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">JavaScript</text>
-<text x="264" y="462" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">3.3%</text>
-<path d="M784.33 383h17.60" stroke="#9d81ac" stroke-width="9" fill="none"/>
-<path d="M304 456h10" stroke="#9d81ac" stroke-width="10" fill="none"/>
-<text x="324" y="462" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">HTML</text>
-<text x="536" y="462" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">2.4%</text>
-<path d="M802.93 383h4.07" stroke="#889696" stroke-width="9" fill="none"/>
-<path d="M576 456h10" stroke="#889696" stroke-width="10" fill="none"/>
-<text x="596" y="462" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Unclassified</text>
-<text x="808" y="462" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">0.7%</text>
-<text x="32" y="522" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">SELECTED WORK</text>
-<text x="808" y="522" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" text-anchor="end">MIDI tools for macOS</text>
+</g>
+<text x="32" y="56" fill="#e6f2ef" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="38" text-anchor="start">70ki8suda</text>
+<text x="244" y="54" fill="#65deca" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="17" text-anchor="start">Portfolio &amp; KNo(w)des ↗</text>
+<text x="32" y="94" fill="#a2b9b7" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="21" text-anchor="start">I use AI to create computer graphics,</text>
+<text x="32" y="121" fill="#a2b9b7" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="21" text-anchor="start">games and music tools.</text>
+<path d="M32 150.5H808" stroke="#314447" stroke-width="1" fill="none"/>
+<text x="32" y="181" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">459 PUBLIC COMMITS</text>
+<text x="808" y="181" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" text-anchor="end">By repo primary language · 18 Dec 2025 – 17 Dec 2026</text>
+<path d="M32.00 201h602.56" stroke="#65deca" stroke-width="6" fill="none"/>
+<path d="M32 229h10" stroke="#65deca" stroke-width="10" fill="none"/>
+<text x="52" y="235" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">TypeScript</text>
+<text x="264" y="235" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">77.8%</text>
+<path d="M635.56 201h97.06" stroke="#ce785c" stroke-width="6" fill="none"/>
+<path d="M304 229h10" stroke="#ce785c" stroke-width="10" fill="none"/>
+<text x="324" y="235" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Rust</text>
+<text x="536" y="235" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">12.6%</text>
+<path d="M733.61 201h24.36" stroke="#7793c4" stroke-width="6" fill="none"/>
+<path d="M576 229h10" stroke="#7793c4" stroke-width="10" fill="none"/>
+<text x="596" y="235" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Swift</text>
+<text x="808" y="235" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">3.3%</text>
+<path d="M758.97 201h24.36" stroke="#d3ae50" stroke-width="6" fill="none"/>
+<path d="M32 260h10" stroke="#d3ae50" stroke-width="10" fill="none"/>
+<text x="52" y="266" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">JavaScript</text>
+<text x="264" y="266" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">3.3%</text>
+<path d="M784.33 201h17.60" stroke="#9d81ac" stroke-width="6" fill="none"/>
+<path d="M304 260h10" stroke="#9d81ac" stroke-width="10" fill="none"/>
+<text x="324" y="266" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">HTML</text>
+<text x="536" y="266" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">2.4%</text>
+<path d="M802.93 201h4.07" stroke="#889696" stroke-width="6" fill="none"/>
+<path d="M576 260h10" stroke="#889696" stroke-width="10" fill="none"/>
+<text x="596" y="266" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Unclassified</text>
+<text x="808" y="266" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">0.7%</text>
 </svg>
