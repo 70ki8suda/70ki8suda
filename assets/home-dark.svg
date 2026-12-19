@@ -48,6 +48,7 @@
 <text x="32" y="94" fill="#a2b9b7" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="21" text-anchor="start">I use AI to create computer graphics,</text>
 <text x="32" y="121" fill="#a2b9b7" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="21" text-anchor="start">games and music tools.</text>
 <path d="M32 150.5H808" stroke="#314447" stroke-width="1" fill="none"/>
+<!-- stats -->
 <text x="32" y="181" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">459 PUBLIC COMMITS</text>
 <text x="808" y="181" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" text-anchor="end">By repo primary language · 18 Dec 2025 – 17 Dec 2026</text>
 <path d="M32.00 201h602.56" stroke="#65deca" stroke-width="6" fill="none"/>
@@ -74,4 +75,5 @@
 <path d="M576 260h10" stroke="#889696" stroke-width="10" fill="none"/>
 <text x="596" y="266" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Unclassified</text>
 <text x="808" y="266" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">0.7%</text>
+<!-- /stats -->
 </svg>
