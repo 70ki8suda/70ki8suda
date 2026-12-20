@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300">
-<title>70ki8suda — Portfolio &amp; KNo(w)des · ポートフォリオと、AIとともに思考を深める記事・知識のつながり。 I use AI to create computer graphics, games and music tools. 462 public commits by repository primary language (19 Dec 2025 – 18 Dec 2026): TypeScript 77.3%, Rust 12.6%, Swift 3.2%, JavaScript 3.2%, HTML 2.4%, Python 1.3%</title>
+<title>70ki8suda — Portfolio &amp; KNo(w)des · ポートフォリオと、AIとともに思考を深める記事・知識のつながり。 I use AI to create computer graphics, games and music tools. 465 public commits by repository primary language (20 Dec 2025 – 19 Dec 2026): TypeScript 76.8%, Rust 12.5%, Swift 3.2%, JavaScript 3.2%, HTML 2.4%, Python 1.9%</title>
 <rect width="840" height="300" fill="#101b1d"/>
 <g transform="translate(257 2) scale(.695 .53)">
 <style>@media(prefers-reduced-motion:no-preference){.wave{animation:drift 7s ease-in-out infinite alternate}@keyframes drift{to{transform:translateY(-7px)}}}</style>
@@ -49,31 +49,31 @@
 <text x="32" y="121" fill="#a2b9b7" font-family="Helvetica Neue,Arial,Hiragino Sans,Yu Gothic,sans-serif" font-size="21" text-anchor="start">games and music tools.</text>
 <path d="M32 150.5H808" stroke="#314447" stroke-width="1" fill="none"/>
 <!-- stats -->
-<text x="32" y="181" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">462 PUBLIC COMMITS</text>
-<text x="808" y="181" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" text-anchor="end">By repo primary language · 19 Dec 2025 – 18 Dec 2026</text>
-<path d="M32.00 201h598.64" stroke="#65deca" stroke-width="6" fill="none"/>
+<text x="32" y="181" fill="#65deca" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">465 PUBLIC COMMITS</text>
+<text x="808" y="181" fill="#a2b9b7" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" text-anchor="end">By repo primary language · 20 Dec 2025 – 19 Dec 2026</text>
+<path d="M32.00 201h594.77" stroke="#65deca" stroke-width="6" fill="none"/>
 <path d="M32 229h10" stroke="#65deca" stroke-width="10" fill="none"/>
 <text x="52" y="235" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">TypeScript</text>
-<text x="264" y="235" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">77.3%</text>
-<path d="M631.64 201h96.42" stroke="#ce785c" stroke-width="6" fill="none"/>
+<text x="264" y="235" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">76.8%</text>
+<path d="M627.77 201h95.79" stroke="#ce785c" stroke-width="6" fill="none"/>
 <path d="M304 229h10" stroke="#ce785c" stroke-width="10" fill="none"/>
 <text x="324" y="235" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Rust</text>
-<text x="536" y="235" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">12.6%</text>
-<path d="M729.06 201h24.19" stroke="#7793c4" stroke-width="6" fill="none"/>
+<text x="536" y="235" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">12.5%</text>
+<path d="M724.56 201h24.03" stroke="#7793c4" stroke-width="6" fill="none"/>
 <path d="M576 229h10" stroke="#7793c4" stroke-width="10" fill="none"/>
 <text x="596" y="235" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Swift</text>
 <text x="808" y="235" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">3.2%</text>
-<path d="M754.25 201h24.19" stroke="#d3ae50" stroke-width="6" fill="none"/>
+<path d="M749.59 201h24.03" stroke="#d3ae50" stroke-width="6" fill="none"/>
 <path d="M32 260h10" stroke="#d3ae50" stroke-width="10" fill="none"/>
 <text x="52" y="266" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">JavaScript</text>
 <text x="264" y="266" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">3.2%</text>
-<path d="M779.45 201h17.48" stroke="#9d81ac" stroke-width="6" fill="none"/>
+<path d="M774.62 201h17.36" stroke="#9d81ac" stroke-width="6" fill="none"/>
 <path d="M304 260h10" stroke="#9d81ac" stroke-width="10" fill="none"/>
 <text x="324" y="266" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">HTML</text>
 <text x="536" y="266" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">2.4%</text>
-<path d="M797.92 201h9.08" stroke="#889696" stroke-width="6" fill="none"/>
+<path d="M792.98 201h14.02" stroke="#889696" stroke-width="6" fill="none"/>
 <path d="M576 260h10" stroke="#889696" stroke-width="10" fill="none"/>
 <text x="596" y="266" fill="#e6f2ef" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">Python</text>
-<text x="808" y="266" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">1.3%</text>
+<text x="808" y="266" fill="#a2b9b7" font-family="Menlo,Consolas,monospace" font-size="18" text-anchor="end">1.9%</text>
 <!-- /stats -->
 </svg>
