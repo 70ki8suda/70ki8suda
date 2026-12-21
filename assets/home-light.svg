@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300">
-<title>70ki8suda — Portfolio &amp; KNo(w)des · ポートフォリオと、AIとともに思考を深める記事・知識のつながり。 I use AI to create computer graphics, games and music tools. 465 public commits by repository primary language (20 Dec 2025 – 19 Dec 2026): TypeScript 76.8%, Rust 12.5%, Swift 3.2%, JavaScript 3.2%, HTML 2.4%, Python 1.9%</title>
+<title>70ki8suda — Portfolio &amp; KNo(w)des · ポートフォリオと、AIとともに思考を深める記事・知識のつながり。 I use AI to create computer graphics, games and music tools. 465 public commits by repository primary language (21 Dec 2025 – 20 Dec 2026): TypeScript 76.8%, Rust 12.5%, Swift 3.2%, JavaScript 3.2%, HTML 2.4%, Python 1.9%</title>
 <rect width="840" height="300" fill="#f4f7f6"/>
 <g transform="translate(257 2) scale(.695 .53)">
 <style>@media(prefers-reduced-motion:no-preference){.wave{animation:drift 7s ease-in-out infinite alternate}@keyframes drift{to{transform:translateY(-7px)}}}</style>
@@ -50,7 +50,7 @@
 <path d="M32 150.5H808" stroke="#cbd9d6" stroke-width="1" fill="none"/>
 <!-- stats -->
 <text x="32" y="181" fill="#00796f" font-family="Menlo,Consolas,monospace" font-size="17" text-anchor="start">465 PUBLIC COMMITS</text>
-<text x="808" y="181" fill="#506462" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" text-anchor="end">By repo primary language · 20 Dec 2025 – 19 Dec 2026</text>
+<text x="808" y="181" fill="#506462" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" text-anchor="end">By repo primary language · 21 Dec 2025 – 20 Dec 2026</text>
 <path d="M32.00 201h594.77" stroke="#00796f" stroke-width="6" fill="none"/>
 <path d="M32 229h10" stroke="#00796f" stroke-width="10" fill="none"/>
 <text x="52" y="235" fill="#142625" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" text-anchor="start">TypeScript</text>
